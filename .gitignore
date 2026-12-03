@@ -1,0 +1,25 @@
+# Configuración local (puede llevar contraseñas de la base de datos)
+inc/config.php
+
+# Registros y volcados
+*.log
+logs/
+*.sql.bak
+
+# Entorno y dependencias
+.env
+.env.*
+node_modules/
+
+# Capturas temporales
+capturas/tmp/
+capturas-tmp/
+
+# Restos del sistema y del editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
